@@ -8,6 +8,10 @@
 
 Your journal, prayer log and location never leave your phone through Solo Quest. Location is used only when you ask for it, to work out prayer times and the Qibla.
 
+## The iPhone home-screen version
+
+It is a web page hosted on GitHub Pages, so GitHub receives your internet address when the app is downloaded or updated ([GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). If you type a character the app has no letters for, such as some emoji, it may download a font from Google, which also receives your internet address. What you write is not sent. This version has no sign-in, backup, emails or calendar link.
+
 ## If you turn on online backup
 
 - Signing in with Google gives the app your name, email address and account ID.
